@@ -1,20 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Leather Goods Storefront
 
-# Run and deploy your AI Studio app
+A storefront prototype for a leather goods brand, built with TypeScript and Vite. This repo is a frontend prototype, not a claim of a live store or production checkout.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/26c28d55-47e6-482b-8b97-fc5eaa133718
+Requires Node.js and npm. If you need to configure the app locally, use [the example environment file](./.env.example) as a reference. Do not commit real keys.
 
-## Run Locally
+```sh
+npm ci
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open the URL printed by Vite. See [src/](./src/) for application code and [metadata.json](./metadata.json) for the AI Studio project metadata.
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+[Original Google AI Studio workspace](https://ai.studio/apps/26c28d55-47e6-482b-8b97-fc5eaa133718) (may require access).
